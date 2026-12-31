@@ -275,6 +275,6 @@ on({ id: 'harvia-fenix.0.info.heatingAnomaly', change: 'ne', val: true }, functi
 ## License
 MIT License
 
-Copyright (c) 2026 meistermopper <meister.mopper@gmail.com>
+Copyright (c) 2026-2027 meistermopper <meister.mopper@gmail.com>
 
 See the [LICENSE](../../LICENSE) file for the full license text.
